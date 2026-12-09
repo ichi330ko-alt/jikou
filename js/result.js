@@ -992,6 +992,9 @@
 
     byId("symbol-name").textContent = symbolData.symbolName;
 
+    const tenrinLink = byId("tenrin2027-link");
+    if (tenrinLink) tenrinLink.href = "tenrin2027.html?gem=" + encodeURIComponent(symbolData.symbolName.replace(/の座$/, ""));
+
     byId("symbol-romaji").textContent = symbolData.romaji;
 
     const rankedAxisKeys = getRankedAxisKeys(result, primaryAxisKey);
