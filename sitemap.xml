@@ -1,46 +1,78 @@
-
-<?xml version="1.0" encoding="UTF-8"?>
-
+<?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
   <url>
     <loc>https://ichi330ko-alt.github.io/jikou/</loc>
-    <priority>1.0</priority>
   </url>
-
   <url>
     <loc>https://ichi330ko-alt.github.io/jikou/about.html</loc>
-    <priority>0.9</priority>
   </url>
-
   <url>
     <loc>https://ichi330ko-alt.github.io/jikou/analysis.html</loc>
-    <priority>0.9</priority>
   </url>
-
   <url>
-    <loc>https://ichi330ko-alt.github.io/jikou/result.html</loc>
-    <priority>0.8</priority>
+    <loc>https://ichi330ko-alt.github.io/jikou/commerce.html</loc>
   </url>
-
-  <url>
-    <loc>https://ichi330ko-alt.github.io/jikou/contents.html</loc>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://ichi330ko-alt.github.io/jikou/privacy.html</loc>
-    <priority>0.5</priority>
-  </url>
-
-  <url>
-    <loc>https://ichi330ko-alt.github.io/jikou/terms.html</loc>
-    <priority>0.5</priority>
-  </url>
-
   <url>
     <loc>https://ichi330ko-alt.github.io/jikou/contact.html</loc>
-    <priority>0.5</priority>
   </url>
-
+  <url>
+    <loc>https://ichi330ko-alt.github.io/jikou/contents.html</loc>
+  </url>
+  <url>
+    <loc>https://ichi330ko-alt.github.io/jikou/omikuji-origin.html</loc>
+  </url>
+  <url>
+    <loc>https://ichi330ko-alt.github.io/jikou/omikuji.html</loc>
+  </url>
+  <url>
+    <loc>https://ichi330ko-alt.github.io/jikou/personal.html</loc>
+  </url>
+  <url>
+    <loc>https://ichi330ko-alt.github.io/jikou/personal-direct.html</loc>
+  </url>
+  <url>
+    <loc>https://ichi330ko-alt.github.io/jikou/personal-form.html</loc>
+  </url>
+  <url>
+    <loc>https://ichi330ko-alt.github.io/jikou/privacy.html</loc>
+  </url>
+  <url>
+    <loc>https://ichi330ko-alt.github.io/jikou/studio.html</loc>
+  </url>
+  <url>
+    <loc>https://ichi330ko-alt.github.io/jikou/studio_flower_wave.html</loc>
+  </url>
+  <url>
+    <loc>https://ichi330ko-alt.github.io/jikou/terms.html</loc>
+  </url>
+  <url>
+    <loc>https://ichi330ko-alt.github.io/jikou/wealth-charms.html</loc>
+  </url>
+  <url>
+    <loc>https://ichi330ko-alt.github.io/jikou/wealth-diagnosis.html</loc>
+  </url>
+  <url>
+    <loc>https://ichi330ko-alt.github.io/jikou/tenrin2027.html</loc>
+  </url>
+  <url>
+    <loc>https://ichi330ko-alt.github.io/jikou/en/</loc>
+  </url>
+  <url>
+    <loc>https://ichi330ko-alt.github.io/jikou/en/about.html</loc>
+  </url>
+  <url>
+    <loc>https://ichi330ko-alt.github.io/jikou/en/analysis.html</loc>
+  </url>
+  <url>
+    <loc>https://ichi330ko-alt.github.io/jikou/en/omikuji-origin.html</loc>
+  </url>
+  <url>
+    <loc>https://ichi330ko-alt.github.io/jikou/en/omikuji.html</loc>
+  </url>
+  <url>
+    <loc>https://ichi330ko-alt.github.io/jikou/en/wealth-charms.html</loc>
+  </url>
+  <url>
+    <loc>https://ichi330ko-alt.github.io/jikou/en/wealth-diagnosis.html</loc>
+  </url>
 </urlset>
